@@ -1,6 +1,6 @@
 {
   "workflow": {
-    "generated_at": "2026-12-02T21:35:39.028Z",
+    "generated_at": "2026-12-03T15:55:11.176Z",
     "articles_in_feed": 400,
     "deepseek_translated_before_run": 399,
     "deepseek_untranslated_before_run": 1,
@@ -18,9 +18,9 @@
       }
     ],
     "event_name": "schedule",
-    "run_id": "46974673796",
-    "sha": "db04c2bb21fb94fbfa62513adc55fb1fd2b920fd",
-    "completed_at": "2026-12-02T21:35:39.129Z",
+    "run_id": "47144291310",
+    "sha": "1f58ae3992b49429b5ab1b8195732f449d6b9b04",
+    "completed_at": "2026-12-03T15:55:11.275Z",
     "fetch_outcome": "skipped",
     "translate_outcome": "skipped",
     "build_outcome": "skipped",
